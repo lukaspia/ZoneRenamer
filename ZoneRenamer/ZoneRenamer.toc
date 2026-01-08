@@ -1,0 +1,9 @@
+## Interface: 110007
+## Title: Zone Renamer
+## Notes: Zmienia nazwy krain na własne
+## Author: Lukas
+## Version: 0.1
+## SavedVariables: ZoneRenamerMissing
+
+ZoneNames.lua
+ZoneRenamer.lua
